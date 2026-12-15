@@ -9,7 +9,7 @@ The analysis captures how music consumption and industry revenue changed over ti
 ## Research Questions
 
 - How did the introduction of digital formats affect total revenue?
-- What is the relationship between the decline of physical formats and the rise of digital music, and does it suggest that digital music replaces physical sales?
+- What is the relationship between the decline of physical formats and the rise of digital music?
 - How has the variety of music formats changed over time?
 
 ## Tools Used
