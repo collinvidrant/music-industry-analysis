@@ -28,7 +28,9 @@ Tableau - Data Visualization and Analysis
 These visualizations highlight trends in U.S. music industry revenue and sales, showing how the popularity of different music formats changed between 1973 and 2019.
 
 ![Physical vs. Digital: Music Revenue Across Five Decades](visualizations/stackedarea.png)
+
 ![Total Unit Sales Across All Formats](visualizations/treemap.png)
+
 ![Top 10 Formats By Peak Revenue](visualizations/bars.png)
 
 ## Project Materials
