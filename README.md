@@ -14,8 +14,8 @@ The analysis captures how music consumption and industry revenue changed over ti
 
 ## Tools Used
 
-Google Sheets - Data Preparation
-Tableau - Data Visualization and Analysis
+- Google Sheets - Data Preparation
+- Tableau - Data Visualization and Analysis
 
 ## Key Findings
 
@@ -25,7 +25,7 @@ Tableau - Data Visualization and Analysis
 
 ## Visualizations
 
-These visualizations highlight trends in U.S. music industry revenue and sales, showing how the popularity of different music formats changed between 1973 and 2019.
+These visualizations highlight trends in U.S. music industry revenue and sales, highlighting how the popularity of different music formats changed between 1973 and 2019.
 
 ![Physical vs. Digital: Music Revenue Across Five Decades](visualizations/stackedarea.png)
 
