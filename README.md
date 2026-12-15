@@ -4,13 +4,13 @@
 
 This project examines changes in the U.S. music industry from 1973-2019 using historical sales and revenue data from the Recording Industry Association of America (RIAA).
 
-The analysis explains how music consumption and industry revenue changed over time, with a focus on the transition from physical formats to digital formats and streaming. 
+The analysis captures how music consumption and industry revenue changed over time, with a focus on the transition from physical formats to digital formats and streaming. 
 
 ## Research Questions
 
-How did the introduction of digital formats affect total revenue?
-What is the relationship between the decline of physical formats and the rise of digital music, and does it suggest that digital music replaces physical sales?
-How has the variety of music formats changed over time?
+- How did the introduction of digital formats affect total revenue?
+- What is the relationship between the decline of physical formats and the rise of digital music, and does it suggest that digital music replaces physical sales?
+- How has the variety of music formats changed over time?
 
 ## Tools Used
 
@@ -25,7 +25,7 @@ Tableau - Data Visualization and Analysis
 
 ## Visualizations
 
-These visualizations show key trends in U.S. music industry revenue and sales, showing how the popularity of different music formats changed between 1973 and 2019.
+These visualizations highlight trends in U.S. music industry revenue and sales, showing how the popularity of different music formats changed between 1973 and 2019.
 
 - [Physical vs. Digital: Music Revenue Across Five Decades](visualizations/stackedarea.png)
 - [Total Unit Sales Across All Formats](visualizations/treemap.png)
@@ -39,11 +39,11 @@ These visualizations show key trends in U.S. music industry revenue and sales, s
 ## Contributions
 
 - Found, prepared, and organized the dataset using Google Sheets.
-- Created three Tableau visualizations to explore music industry revenue and sales trends.
+- Designed and created three Tableau visualizations to explore music industry revenue and sales trends.
 - Contributed to the analysis and interpretation of key findings.
 - Collaborated on the final report and presentation.
 
-## Additional Information
+## Project Information
 
 - Completed: March 2026
-- Data Source: https://www.kaggle.com/datasets/thedevastator/music-sales-data
+- Data Source: [Kaggle - Music Sales Data](https://www.kaggle.com/datasets/thedevastator/music-sales-data)
