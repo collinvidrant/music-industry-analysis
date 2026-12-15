@@ -37,6 +37,7 @@ These visualizations highlight trends in U.S. music industry revenue and sales, 
 
 - [Final Report](reports/FinalReport.pdf)
 - [Final Presentation](reports/FinalPresentation.pdf)
+- [Tableau Workbook](tableau/FinalProject.twb)
 
 ## Contributions
 
